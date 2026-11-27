@@ -2,7 +2,7 @@
 
 Tutorial prático sobre o Git Stash, um recurso do Git que permite guardar temporariamente alterações no diretório de trabalho sem criar um commit. O objetivo é mostrar como interromper uma tarefa, realizar outra atividade e recuperar as modificações posteriormente.
 
-> Vídeo do YouTube: **[ASSISTA AO VÍDEO](COLE_AQUI_O_LINK_DO_VIDEO)**
+> Vídeo do YouTube: **[[ASSISTA AO VÍDEO](https://youtu.be/sRY0hYuiVIs)]**
 
 ## Sobre o conteúdo
 
@@ -55,12 +55,6 @@ Neste tutorial, demonstro esse fluxo no terminal e explico como consultar, recup
 
 Essa diferença é importante quando você deseja manter o Stash disponível para reutilização ou removê-lo depois de recuperar o trabalho.
 
-## Transcrição
-
-A transcrição revisada está disponível em um arquivo separado:
-
-[**Ler a transcrição completa do vídeo**](TRANSCRICAO.md)
-
 ## Para quem é este tutorial
 
 - Desenvolvedores que estão começando a utilizar Git.
@@ -72,8 +66,8 @@ A transcrição revisada está disponível em um arquivo separado:
 
 Este conteúdo faz parte dos tutoriais do **Backstage Tech**, com dicas práticas sobre Git, programação, desenvolvimento de software, ferramentas para desenvolvedores e tecnologia.
 
-- YouTube: [ADICIONE_AQUI_O_LINK_DO_CANAL](COLE_AQUI_O_LINK_DO_CANAL)
-- Site: [ADICIONE_AQUI_O_LINK_DO_SITE](COLE_AQUI_O_LINK_DO_SITE)
+- YouTube: [CANAL DO YOUTUBE](https://www.youtube.com/@backstage-tech)
+- Site: [Meu site](https://luizintech.com.br/)
 
 ---
 
