@@ -144,12 +144,6 @@ Este conteúdo faz parte da série de estudos sobre System Design e Arquitetura 
 
 A proposta é apresentar os conceitos utilizados na construção de sistemas modernos, escaláveis e distribuídos, partindo dos fundamentos e avançando gradualmente para temas mais complexos.
 
-## Próxima aula
-
-Aula 2.2 — Latência, Throughput e Bandwidth.
-
-Vamos entender como esses conceitos influenciam o desempenho, a capacidade de processamento e a escalabilidade de aplicações.
-
 ## Sobre o canal
 
 O **Backstage Tech** publica conteúdos e tutoriais sobre desenvolvimento de software, programação, arquitetura de sistemas, ferramentas para desenvolvedores e tecnologia.
